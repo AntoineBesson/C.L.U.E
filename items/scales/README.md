@@ -6,8 +6,8 @@ answer these items; their scores become the labels the models learn from.
 
 | File | Scale | Items | Traits | Status |
 | --- | --- | --- | --- | --- |
-| `mfq2.json` | MFQ-2 (Atari et al., 2023) | 36 | care, equality, proportionality, loyalty, authority, purity | English in; check the OSF licence |
-| `ous.json` | Oxford Utilitarianism Scale (Kahane et al., 2018) | 9 | impartial_beneficence, instrumental_harm | English in; French to add |
+| `mfq2.json` | MFQ-2 (Atari et al., 2023) | 36 | care, equality, proportionality, loyalty, authority, purity | English and French |
+| `ous.json` | Oxford Utilitarianism Scale (Kahane et al., 2018) | 9 | impartial_beneficence, instrumental_harm | English and French |
 | — | Short Dark Triad, SD3 (Jones & Paulhus, 2014) | 27 | machiavellianism, narcissism, psychopathy | **On hold**: not on Paulhus's public-domain list (the SD4 is) |
 | — | HEXACO-60 (Ashton & Lee, 2009) | 60 | the six HEXACO factors | **On hold**: hexaco.org bars collection through a public app or site |
 
@@ -34,8 +34,10 @@ The spec uses published, validated translations only, and counts translated
 items as new items.
 
 - OUS: OUS-Fr (Carron et al., 2023, *Behavior Research Methods*,
-  doi:10.3758/s13428-023-02250-x), open access, items in Table 6. The paper
-  gives the response anchors in English only.
-- MFQ-2: a French version was used in the paper's Study 2 (France, Belgium,
-  Switzerland). It should be in the OSF materials; no separate French
-  validation paper was found.
+  doi:10.3758/s13428-023-02250-x, Table 6, CC BY 4.0). The paper gives item
+  wording only, so the French instructions and response labels are ours.
+- MFQ-2: the authors' French file on OSF (Materials / MFQ-2 Translations),
+  used in the paper's Study 2. A professional translation; no separate French
+  validation paper. The OSF project shows no licence.
+- MFQ-2 item 27 has two English wordings (see `notes` in `mfq2.json`); the
+  French follows the OSF one.

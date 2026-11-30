@@ -4,9 +4,10 @@
   "citation": "Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., & Dehghani, M. (2023). Morality beyond the WEIRD: How the nomological network of morality varies across cultures. Journal of Personality and Social Psychology, 125(5), 1157-1188.",
   "doi": "10.1037/pspp0000470",
   "materials": "https://osf.io/srtxn/",
-  "terms": "The paper states that all materials are publicly available on OSF. The OSF licence has not been checked yet (see items/scales/README.md).",
+  "terms": "Materials are public on OSF (osf.io/srtxn). The OSF project shows no licence, so default copyright applies: use for research with citation; ask the authors before any commercial use.",
   "instructions": {
-    "en": "For each of the statements below, please indicate how well each statement describes you or your opinions."
+    "en": "For each of the statements below, please indicate how well each statement describes you or your opinions.",
+    "fr": "Veuillez indiquer dans quelle mesure chacune des affirmations suivantes vous correspond ou correspond à vos opinions."
   },
   "response": {
     "min": 1,
@@ -18,13 +19,20 @@
         "Moderately describes me",
         "Describes me fairly well",
         "Describes me extremely well"
+      ],
+      "fr": [
+        "Cela ne me correspond pas du tout",
+        "Cela ne me correspond pas vraiment",
+        "Cela me correspond modérément",
+        "Cela me correspond plutôt bien",
+        "Cela me correspond parfaitement"
       ]
     }
   },
   "scoring": "Mean of the 6 items of each foundation. No reversed items.",
   "languages": {
     "en": "original",
-    "fr": "todo: French version used in the paper's Study 2 (France, Belgium, Switzerland); get it from the OSF materials"
+    "fr": "French version from the authors' OSF materials (Materials/MFQ-2 Translations/French Moral Foundations Questionnaire.docx), used in Study 2. Professional translation; no separate French validation paper."
   },
   "items": [
     {
@@ -33,7 +41,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "Caring for people who have suffered is an important virtue."
+        "en": "Caring for people who have suffered is an important virtue.",
+        "fr": "Se soucier des personnes qui ont souffert est une vertu importante."
       }
     },
     {
@@ -42,7 +51,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "The world would be a better place if everyone made the same amount of money."
+        "en": "The world would be a better place if everyone made the same amount of money.",
+        "fr": "Le monde se porterait mieux si tout le monde gagnait la même quantité d’argent."
       }
     },
     {
@@ -51,7 +61,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "I think people who are more hard-working should end up with more money."
+        "en": "I think people who are more hard-working should end up with more money.",
+        "fr": "Je crois que les personnes qui travaillent plus dur devraient avoir plus d’argent."
       }
     },
     {
@@ -60,7 +71,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "I think children should be taught to be loyal to their country."
+        "en": "I think children should be taught to be loyal to their country.",
+        "fr": "Je pense qu’il faut apprendre aux enfants à être loyaux envers leur pays."
       }
     },
     {
@@ -69,7 +81,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "I think it is important for societies to cherish their traditional values."
+        "en": "I think it is important for societies to cherish their traditional values.",
+        "fr": "Je crois qu’il est important que les sociétés respectent leurs valeurs traditionnelles."
       }
     },
     {
@@ -78,7 +91,8 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "I think the human body should be treated like a temple, housing something sacred within."
+        "en": "I think the human body should be treated like a temple, housing something sacred within.",
+        "fr": "Je crois que le corps humain doit être traité comme un temple, qui abrite quelque chose de sacré."
       }
     },
     {
@@ -87,7 +101,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "I believe that compassion for those who are suffering is one of the most crucial virtues."
+        "en": "I believe that compassion for those who are suffering is one of the most crucial virtues.",
+        "fr": "Je crois que la compassion envers les personnes qui souffrent est l’une des qualités les plus importantes."
       }
     },
     {
@@ -96,7 +111,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "Our society would have fewer problems if people had the same income."
+        "en": "Our society would have fewer problems if people had the same income.",
+        "fr": "Notre société se porterait mieux si tout le monde gagnait la même chose."
       }
     },
     {
@@ -105,7 +121,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "I think people should be rewarded in proportion to what they contribute."
+        "en": "I think people should be rewarded in proportion to what they contribute.",
+        "fr": "Je crois que les gens devraient être récompensés en fonction de ce qu’ils apportent."
       }
     },
     {
@@ -114,7 +131,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "It upsets me when people have no loyalty to their country."
+        "en": "It upsets me when people have no loyalty to their country.",
+        "fr": "Cela m’énerve quand les gens n’ont aucune loyauté envers leur pays."
       }
     },
     {
@@ -123,7 +141,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "I feel that most traditions serve a valuable function in keeping society orderly."
+        "en": "I feel that most traditions serve a valuable function in keeping society orderly.",
+        "fr": "J’estime que la plupart des traditions jouent un rôle précieux pour maintenir l’ordre dans la société."
       }
     },
     {
@@ -132,7 +151,8 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "I believe chastity is an important virtue."
+        "en": "I believe chastity is an important virtue.",
+        "fr": "Je crois que la chasteté est une vertu importante."
       }
     },
     {
@@ -141,7 +161,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "We should all care for people who are in emotional pain."
+        "en": "We should all care for people who are in emotional pain.",
+        "fr": "Nous devrions tous nous préoccuper des personnes qui souffrent émotionnellement."
       }
     },
     {
@@ -150,7 +171,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "I believe that everyone should be given the same quantity of resources in life."
+        "en": "I believe that everyone should be given the same quantity of resources in life.",
+        "fr": "Je crois que tout le monde devrait se voir attribuer la même quantité de ressources dans la vie."
       }
     },
     {
@@ -159,7 +181,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "The effort a worker puts into a job ought to be reflected in the size of a raise they receive."
+        "en": "The effort a worker puts into a job ought to be reflected in the size of a raise they receive.",
+        "fr": "Les efforts qu’un travailleur fournit pour son travail devraient se refléter dans l’augmentation qu’il reçoit."
       }
     },
     {
@@ -168,7 +191,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "Everyone should love their own community."
+        "en": "Everyone should love their own community.",
+        "fr": "Tout le monde devrait aimer la communauté dans laquelle il vit."
       }
     },
     {
@@ -177,7 +201,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "I think obedience to parents is an important virtue."
+        "en": "I think obedience to parents is an important virtue.",
+        "fr": "Je crois que l’obéissance aux parents est une vertu importante."
       }
     },
     {
@@ -186,7 +211,8 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "It upsets me when people use foul language like it is nothing."
+        "en": "It upsets me when people use foul language like it is nothing.",
+        "fr": "Cela m’énerve quand les gens utilisent un langage grossier comme si ce n’était pas grave."
       }
     },
     {
@@ -195,7 +221,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "I am empathetic toward those people who have suffered in their lives."
+        "en": "I am empathetic toward those people who have suffered in their lives.",
+        "fr": "J’éprouve de l’empathie envers les personnes qui ont souffert dans leur vie."
       }
     },
     {
@@ -204,7 +231,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "I believe it would be ideal if everyone in society wound up with roughly the same amount of money."
+        "en": "I believe it would be ideal if everyone in society wound up with roughly the same amount of money.",
+        "fr": "Je crois que ce serait idéal si tout le monde dans la société disposait d’environ la même quantité d’argent."
       }
     },
     {
@@ -213,7 +241,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "It makes me happy when people are recognized on their merits."
+        "en": "It makes me happy when people are recognized on their merits.",
+        "fr": "Je suis heureux/se lorsque des personnes voient leur mérite reconnu."
       }
     },
     {
@@ -222,7 +251,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "Everyone should defend their country, if called upon."
+        "en": "Everyone should defend their country, if called upon.",
+        "fr": "Tout le monde devrait défendre son pays, si on le lui demandait."
       }
     },
     {
@@ -231,7 +261,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "We all need to learn from our elders."
+        "en": "We all need to learn from our elders.",
+        "fr": "Nous devons tous apprendre de nos aînés."
       }
     },
     {
@@ -240,7 +271,8 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "If I found out that an acquaintance had an unusual but harmless sexual fetish I would feel uneasy about them."
+        "en": "If I found out that an acquaintance had an unusual but harmless sexual fetish I would feel uneasy about them.",
+        "fr": "Si je découvrais qu’une connaissance avait un fétiche sexuel inhabituel mais inoffensif, je me sentirais mal à l’aise à son égard."
       }
     },
     {
@@ -249,7 +281,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "Everyone should try to comfort people who are going through something hard."
+        "en": "Everyone should try to comfort people who are going through something hard.",
+        "fr": "Tout le monde devrait essayer de réconforter les personnes qui traversent une épreuve."
       }
     },
     {
@@ -258,7 +291,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "When people work together toward a common goal, they should share the rewards equally, even if some worked harder on it."
+        "en": "When people work together toward a common goal, they should share the rewards equally, even if some worked harder on it.",
+        "fr": "Lorsque des personnes collaborent pour atteindre un même but, elles devraient partager la récompense à parts égales, même si certains ont travaillé plus dur à cette tâche."
       }
     },
     {
@@ -267,7 +301,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "In a fair society, those who work hard should live with higher standards of living."
+        "en": "In a fair society, those who work hard should live with higher standards of living.",
+        "fr": "Dans une société juste, je souhaite que les personnes qui travaillent le plus dur deviennent plus riches que les autres."
       }
     },
     {
@@ -276,7 +311,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "Everyone should feel proud when a person in their community wins in an international competition."
+        "en": "Everyone should feel proud when a person in their community wins in an international competition.",
+        "fr": "Tout le monde devrait se sentir fier quand une personne de sa communauté remporte une compétition internationale."
       }
     },
     {
@@ -285,7 +321,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "I believe that one of the most important values to teach children is to have respect for authority."
+        "en": "I believe that one of the most important values to teach children is to have respect for authority.",
+        "fr": "Je crois que l’une des valeurs les plus importantes à enseigner aux enfants est le respect de l’autorité."
       }
     },
     {
@@ -294,7 +331,8 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "People should try to use natural medicines rather than chemically identical human-made ones."
+        "en": "People should try to use natural medicines rather than chemically identical human-made ones.",
+        "fr": "Les gens devraient essayer de se soigner avec des remèdes naturels plutôt qu’avec des produits artificiels identiques sur le plan chimique."
       }
     },
     {
@@ -303,7 +341,8 @@
       "trait": "care",
       "reversed": false,
       "text": {
-        "en": "It pains me when I see someone ignoring the needs of another human being."
+        "en": "It pains me when I see someone ignoring the needs of another human being.",
+        "fr": "J’ai de la peine quand je vois quelqu’un ignorer les besoins d’un autre être humain."
       }
     },
     {
@@ -312,7 +351,8 @@
       "trait": "equality",
       "reversed": false,
       "text": {
-        "en": "I get upset when some people have a lot more money than others in my country."
+        "en": "I get upset when some people have a lot more money than others in my country.",
+        "fr": "Cela me dérange que des personnes aient beaucoup plus d’argent que d’autres dans mon pays."
       }
     },
     {
@@ -321,7 +361,8 @@
       "trait": "proportionality",
       "reversed": false,
       "text": {
-        "en": "I feel good when I see cheaters get caught and punished."
+        "en": "I feel good when I see cheaters get caught and punished.",
+        "fr": "Je me sens bien lorsque je vois que les tricheurs sont attrapés et punis."
       }
     },
     {
@@ -330,7 +371,8 @@
       "trait": "loyalty",
       "reversed": false,
       "text": {
-        "en": "I believe the strength of a sports team comes from the loyalty of its members to each other."
+        "en": "I believe the strength of a sports team comes from the loyalty of its members to each other.",
+        "fr": "Je crois que la force d’une équipe de sport vient de la loyauté de ses membres les uns envers les autres."
       }
     },
     {
@@ -339,7 +381,8 @@
       "trait": "authority",
       "reversed": false,
       "text": {
-        "en": "I think having a strong leader is good for society."
+        "en": "I think having a strong leader is good for society.",
+        "fr": "Je crois qu’avoir un dirigeant puissant est bon pour la société."
       }
     },
     {
@@ -348,8 +391,12 @@
       "trait": "purity",
       "reversed": false,
       "text": {
-        "en": "I admire people who keep their virginity until marriage."
+        "en": "I admire people who keep their virginity until marriage.",
+        "fr": "J’admire les personnes qui conservent leur virginité jusqu’au mariage."
       }
     }
+  ],
+  "notes": [
+    "Item 27 has two English wordings. The OSF files (English and French) say \"In a fair society, I want people who work harder than others to end up richer than others.\"; the English text here, taken from later research copies of the MFQ-2, says \"...those who work hard should live with higher standards of living.\" The French text translates the OSF wording. Check the JPSP appendix and align the two."
   ]
 }

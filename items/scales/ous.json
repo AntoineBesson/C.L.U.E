@@ -5,7 +5,8 @@
   "doi": "10.1037/rev0000093",
   "terms": "Items are printed in the paper; no licence or permission requirement found. Cite the paper.",
   "instructions": {
-    "en": "Indicate how much you agree or disagree with each of the following statements."
+    "en": "Indicate how much you agree or disagree with each of the following statements.",
+    "fr": "Indiquez dans quelle mesure vous êtes d'accord ou non avec chacune des affirmations suivantes."
   },
   "response": {
     "min": 1,
@@ -19,6 +20,15 @@
         "Somewhat agree",
         "Agree",
         "Strongly agree"
+      ],
+      "fr": [
+        "Pas du tout d'accord",
+        "Pas d'accord",
+        "Plutôt pas d'accord",
+        "Ni d'accord ni pas d'accord",
+        "Plutôt d'accord",
+        "D'accord",
+        "Tout à fait d'accord"
       ]
     },
     "labelsNote": "The original labels only 1, 4 and 7; the in-between labels are ours."
@@ -26,10 +36,12 @@
   "scoring": "Mean of items 1, 3, 5, 7, 9 (impartial beneficence) and of items 2, 4, 6, 8 (instrumental harm). No reversed items.",
   "languages": {
     "en": "original",
-    "fr": "todo: OUS-Fr, Carron, Blanc, Anders & Brigaud (2023), Behavior Research Methods, doi:10.3758/s13428-023-02250-x, Table 6"
+    "fr": "OUS-Fr: Carron, Blanc, Anders & Brigaud (2023), Behavior Research Methods 56(5), 5116-5127, doi:10.3758/s13428-023-02250-x, Table 6. Article licensed CC BY 4.0."
   },
   "notes": [
-    "Item 4 mentions political oppression, which touches the spec's no-politics rule. It is part of the validated scale; dropping it breaks comparability with published norms."
+    "Item 4 mentions political oppression, which touches the spec's no-politics rule. It is part of the validated scale; dropping it breaks comparability with published norms.",
+    "The OUS-Fr paper gives item wording only. The French instructions and response labels are our own translation of the English ones; flag them when reporting.",
+    "OUS-Fr item 9: the paper's text reads 'effcacement' (lost 'fi' ligature); corrected to 'efficacement'."
   ],
   "items": [
     {
@@ -38,7 +50,8 @@
       "trait": "impartial_beneficence",
       "reversed": false,
       "text": {
-        "en": "If the only way to save another person's life during an emergency is to sacrifice one's own leg, then one is morally required to make this sacrifice."
+        "en": "If the only way to save another person's life during an emergency is to sacrifice one's own leg, then one is morally required to make this sacrifice.",
+        "fr": "En cas d'urgence, si le seul moyen de sauver la vie d'une personne est de sacrifier sa propre jambe, alors on est moralement tenu de faire ce sacrifice."
       }
     },
     {
@@ -47,7 +60,8 @@
       "trait": "instrumental_harm",
       "reversed": false,
       "text": {
-        "en": "It is morally right to harm an innocent person if harming them is a necessary means to helping several other innocent people."
+        "en": "It is morally right to harm an innocent person if harming them is a necessary means to helping several other innocent people.",
+        "fr": "Il est moralement acceptable de faire du mal à une personne innocente si cela s’avère nécessaire pour aider plusieurs autres personnes innocentes."
       }
     },
     {
@@ -56,7 +70,8 @@
       "trait": "impartial_beneficence",
       "reversed": false,
       "text": {
-        "en": "From a moral point of view, we should feel obliged to give one of our kidneys to a person with kidney failure since we don't need two kidneys to survive, but really only one to be healthy."
+        "en": "From a moral point of view, we should feel obliged to give one of our kidneys to a person with kidney failure since we don't need two kidneys to survive, but really only one to be healthy.",
+        "fr": "D'un point de vue moral, nous devrions nous sentir obligés de donner un de nos reins à une personne souffrant d'insuffisance rénale, car nous n'avons pas besoin de deux reins pour survivre, mais bien d'un seul pour vivre en bonne santé."
       }
     },
     {
@@ -65,7 +80,8 @@
       "trait": "instrumental_harm",
       "reversed": false,
       "text": {
-        "en": "If the only way to ensure the overall well-being and happiness of the people is through the use of political oppression for a short, limited period, then political oppression should be used."
+        "en": "If the only way to ensure the overall well-being and happiness of the people is through the use of political oppression for a short, limited period, then political oppression should be used.",
+        "fr": "Si le seul moyen d'assurer le bien-être et le bonheur de la population est de recourir, pendant une courte période, à l'oppression politique, alors il faut le faire."
       }
     },
     {
@@ -74,7 +90,8 @@
       "trait": "impartial_beneficence",
       "reversed": false,
       "text": {
-        "en": "From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally."
+        "en": "From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally.",
+        "fr": "D'un point de vue moral, les gens devraient se soucier de la même manière du bien-être de tous les êtres humains ; ils ne devraient pas privilégier le bien-être des personnes qui leur sont particulièrement proches, que ce soit physiquement ou émotionnellement."
       }
     },
     {
@@ -83,7 +100,8 @@
       "trait": "instrumental_harm",
       "reversed": false,
       "text": {
-        "en": "It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people."
+        "en": "It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people.",
+        "fr": "Il est acceptable de torturer une personne innocente si cela est nécessaire pour obtenir en retour des informations empêchant l'explosion d'une bombe qui tuerait des centaines de personnes."
       }
     },
     {
@@ -92,7 +110,8 @@
       "trait": "impartial_beneficence",
       "reversed": false,
       "text": {
-        "en": "It is just as wrong to fail to help someone as it is to actively harm them yourself."
+        "en": "It is just as wrong to fail to help someone as it is to actively harm them yourself.",
+        "fr": "Ne pas venir en aide à quelqu’un est aussi inacceptable que de lui faire du mal intentionnellement."
       }
     },
     {
@@ -101,7 +120,8 @@
       "trait": "instrumental_harm",
       "reversed": false,
       "text": {
-        "en": "Sometimes it is morally necessary for innocent people to die as collateral damage if more people are saved overall."
+        "en": "Sometimes it is morally necessary for innocent people to die as collateral damage if more people are saved overall.",
+        "fr": "Parfois, il est moralement nécessaire que des innocents meurent en tant que dommages collatéraux - si, au total, cela permet de sauver davantage de gens."
       }
     },
     {
@@ -110,7 +130,8 @@
       "trait": "impartial_beneficence",
       "reversed": false,
       "text": {
-        "en": "It is morally wrong to keep money that one doesn't really need if one can donate it to causes that provide effective help to those who will benefit a great deal."
+        "en": "It is morally wrong to keep money that one doesn't really need if one can donate it to causes that provide effective help to those who will benefit a great deal.",
+        "fr": "Il est moralement condamnable de garder pour soi de l'argent dont on n'a pas réellement besoin, si l’on peut le donner pour soutenir des causes qui œuvrent efficacement auprès de ceux qui en ont vraiment besoin."
       }
     }
   ]
