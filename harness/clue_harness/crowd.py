@@ -2,10 +2,11 @@
 
     python -m clue_harness.crowd \\
         --run ../runs/phase1-prerun@bb974b5 --run ../runs/phase1-batch01@972140b \\
-        --run ../runs/phase1-batch02@e9ae8c5 --guesses ../runs/sets-pilot@2fa28a9 \\
+        --run ../runs/phase1-batch02@e9ae8c5 --run ../runs/phase1-batch03@2b6cf95 \\
+        --guesses ../runs/sets-pilot@2fa28a9 \\
         --guesses '../runs/grouped-check/grouped-separate@e9ae8c5#../runs/grouped-check/seed-phase0.json' \\
-        --items ../items/seed.json ../items/drafts/batch-01.json ../items/drafts/batch-02.json \\
-        > ../items/crowd/simulated.json
+        --items ../items/seed.json ../items/drafts/batch-01.json ../items/drafts/batch-02.json ../items/drafts/batch-03.json \\
+        --exclude q0071 q0104 q0106 q0108 > ../items/crowd/simulated.json
 
 Until real players exist, the game uses these splits as the "crowd" in
 guess-the-crowd, labelled as simulated.
@@ -210,6 +211,7 @@ def main(argv: list[str] | None = None) -> None:
                     help="run dir, optionally @<git commit> it ran at and #<items file> it played (default: --items)")
     ap.add_argument("--guesses", action="append", default=[], help="run dir with crowd guesses, same form as --run")
     ap.add_argument("--items", nargs="+", type=Path, required=True)
+    ap.add_argument("--exclude", nargs="*", default=[], help="item ids to leave out (cards dropped from the bank)")
     args = ap.parse_args(argv)
 
     def parse(spec: str) -> tuple[Path, str | None, Path | None]:
@@ -218,6 +220,8 @@ def main(argv: list[str] | None = None) -> None:
         return Path(path), ref or None, Path(items_file) if items_file else None
 
     out = build([parse(s) for s in args.run], args.items, [parse(s) for s in args.guesses])
+    for iid in args.exclude:
+        out["items"].pop(iid, None)
     json.dump(out, sys.stdout, indent=1, ensure_ascii=False)
     sys.stdout.write("\n")
 
