@@ -29,6 +29,8 @@ export function Card({ item, tracking, playerId, sessionId, onDone, onSkip }: Pr
   const [options] = useState<ChoiceOption[] | null>(() =>
     spec.type === 'choice' || spec.type === 'binary' ? shuffle(spec.options) : null,
   )
+  // Colours follow the original order, so an option keeps its colour on the guess and reveal screens.
+  const colourOf = (key: string) => (spec.type === 'choice' || spec.type === 'binary' ? spec.options.findIndex((x) => x.key === key) : 0)
   const [askConfirm] = useState(() => Math.random() < CONFIG.confirmProbability)
   const recorder = useRef<SignalRecorder | null>(null)
   if (tracking && recorder.current === null) recorder.current = new SignalRecorder()
@@ -179,7 +181,7 @@ export function Card({ item, tracking, playerId, sessionId, onDone, onSkip }: Pr
           {options.map((o, i) => (
             <button
               key={o.key}
-              className={value === o.key ? `option c${i} selected` : `option c${i}`}
+              className={`option c${colourOf(o.key)}${value === o.key ? ' selected' : ''}`}
               style={{ '--i': i } as React.CSSProperties}
               disabled={phase !== 'answering'}
               onPointerEnter={() => rec?.hoverOption(o.key)}
