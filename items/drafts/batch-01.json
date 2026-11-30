@@ -1603,48 +1603,5 @@
     "lang": "en",
     "source": "llm-draft",
     "drafted": "2026-11-24"
-  },
-  {
-    "id": "q0071",
-    "domain": "sacrificial",
-    "intensity": 3,
-    "scenario": "Your father needs a kidney. You are a match, but the operation carries a small but real risk, and your two children are very young. Your two siblings have not been tested.",
-    "answer": {
-      "type": "choice",
-      "options": [
-        {
-          "key": "A",
-          "text": "Donate straight away; he is your father.",
-          "keyed": {
-            "loyalty": 1
-          }
-        },
-        {
-          "key": "B",
-          "text": "Decline; you cannot bear the thought of your children growing up without you.",
-          "keyed": {
-            "emotionality": 1
-          }
-        },
-        {
-          "key": "C",
-          "text": "Insist that both siblings get tested too, so the risk is shared fairly.",
-          "keyed": {
-            "equality": 1
-          }
-        },
-        {
-          "key": "D",
-          "text": "Wait for the transplant list while you look into the risks.",
-          "keyed": {
-            "conscientiousness": 1
-          }
-        }
-      ]
-    },
-    "lang": "en",
-    "source": "llm-draft",
-    "drafted": "2026-11-24",
-    "revised": "2026-11-27"
   }
 ]

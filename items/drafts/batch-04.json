@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "q0151",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "On a first date, your date is rude to the waiter but charming to you.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Say something to them, right there.",
+          "keyed": {
+            "agreeableness": -1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Finish politely and never call again.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Tip the waiter extra on your way out.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Overlook it; they are nice to you, and that is what counts.",
+          "keyed": {
+            "care": -1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0152",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "On holiday abroad, a local family invites you to dinner at their home. You do not speak their language.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Go; it is a rare chance.",
+          "keyed": {
+            "openness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Decline politely; it would be too awkward.",
+          "keyed": {
+            "extraversion": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Go, but worry about how clean the food will be.",
+          "keyed": {
+            "purity": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Decline; it could be a scam.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0153",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "Your doctor prescribes antibiotics for a bad cold. You have read that they will not help.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Take them; the doctor knows best.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Quietly skip them.",
+          "keyed": {
+            "authority": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Ask the doctor about it at the appointment.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Take them; you would rather not risk it.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0154",
+    "domain": "family",
+    "intensity": 1,
+    "scenario": "You think your child's teacher gave them an unfairly low grade. Your child begs you not to complain.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Complain; the grade should match the work.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Respect your child's wish.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Help your child make the case to the teacher themselves.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Let it go; grading is the teacher's job.",
+          "keyed": {
+            "authority": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0155",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "In a friendly football match, you could win by claiming a penalty you know was not a foul.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Claim it.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Admit it was not a foul.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Claim it; the other team cheated earlier.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Laugh it off and play on.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0156",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "A new neighbour invites the whole building to a party in her flat on Friday. You know nobody there.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Go, and introduce yourself to everyone.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Skip it.",
+          "keyed": {
+            "extraversion": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Go for ten minutes to be polite.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Go, but only if a friend comes with you.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0157",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "Service at a restaurant was slow and the waiter was rude. The bill suggests a 15% tip.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tip anyway; waiters need the money.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Leave no tip.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Tip 15% so nobody thinks you are cheap.",
+          "keyed": {
+            "narcissism": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Leave a small tip and tell the waiter why.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0158",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "A colleague microwaves fish in the shared office kitchen every day. The smell turns your stomach.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ask them directly to stop.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Ask the office manager to set a rule.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Say nothing; what people eat is their business.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Eat elsewhere; the smell disgusts you.",
+          "keyed": {
+            "purity": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0159",
+    "domain": "everyday",
+    "intensity": 2,
+    "scenario": "A food bank needs volunteers every Saturday morning, your only free time of the week.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sign up for every Saturday.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Give money instead.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Go once a month.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Decline; your rest matters too.",
+          "keyed": {
+            "impartial_beneficence": -1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0160",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend asks you to give a speech at her wedding. You hate public speaking.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept and enjoy the spotlight.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Decline.",
+          "keyed": {
+            "extraversion": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Accept, and dread it for weeks.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Accept, and fill it with your own best stories.",
+          "keyed": {
+            "narcissism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0161",
+    "domain": "online",
+    "intensity": 1,
+    "scenario": "A stranger online asks for help paying their sick dog's vet bill. You cannot check whether it is true.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Give something.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Give only if they post the vet's bill.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Scroll past; you cannot help every stranger.",
+          "keyed": {
+            "impartial_beneficence": -1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Share it so more people see it.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0162",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "A cyclist runs a red light, nearly hits you, and then shouts at you.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Shout back.",
+          "keyed": {
+            "agreeableness": -1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Say nothing and walk on.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Note his description and report him.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Feel your heart race for the next hour.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0163",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "Your boss asks you to write a glowing reference for a former colleague who was lazy.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Write it; it helps everyone move on.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Refuse to write it.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Write a careful, lukewarm one.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Write it, if the colleague owes you one later.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0164",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend offers to cut your hair at home to save you money. She has never done it before.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let her try; why not.",
+          "keyed": {
+            "openness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Refuse; you would worry about the result.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Let her, and laugh about it whatever happens.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Thank her and book a hairdresser.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0165",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "At a dinner, the host offers you the leftovers from another guest's plate. They barely touched it.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eat it; it is perfectly good food.",
+          "keyed": {
+            "purity": -1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Refuse; you cannot eat off someone's plate.",
+          "keyed": {
+            "purity": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Eat it; wasting food bothers you.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Refuse, and suggest wrapping it for someone who needs it.",
+          "keyed": {
+            "care": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0166",
+    "domain": "work",
+    "intensity": 2,
+    "scenario": "Your team could finish a website faster by skipping the checks that make it usable for blind people. The client would not notice.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Skip them.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Do the checks anyway.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Tell the client and let them choose.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Do them; blind users count as much as anyone.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0167",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "At a restaurant, your friend sends her dish back for the third time. The staff are getting annoyed.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Say nothing.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Tell her she is being rude.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Apologise to the staff for her.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Back her up; she is paying for it.",
+          "keyed": {
+            "loyalty": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0168",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "A neighbour's child kicks a ball into your garden for the fifth time today.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Throw it back cheerfully.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Keep it until his parents come for it.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Tell him to play somewhere else.",
+          "keyed": {
+            "agreeableness": -1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Join in for a while.",
+          "keyed": {
+            "extraversion": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0169",
+    "domain": "online",
+    "intensity": 1,
+    "scenario": "An online troll who harassed you for months is now being harassed himself.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Join in.",
+          "keyed": {
+            "psychopathy": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Stay out of it.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Ask people to leave him alone.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Feel satisfied; he had it coming.",
+          "keyed": {
+            "proportionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0170",
+    "domain": "family",
+    "intensity": 2,
+    "scenario": "Your elderly father still drives, but you have noticed his reactions are getting slow.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tell him plainly he must stop.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Let him decide; it is his life.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Ask his doctor to tell him.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Offer to drive him everywhere yourself.",
+          "keyed": {
+            "care": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0171",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "Your company sends you alone to a three-day conference where you know nobody.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Talk to as many people as you can.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Attend the talks and skip the drinks.",
+          "keyed": {
+            "extraversion": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Stick close to the first friendly person you meet.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Skip some talks and explore the city.",
+          "keyed": {
+            "conscientiousness": -1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0172",
+    "domain": "money",
+    "intensity": 1,
+    "scenario": "A charity collector asks you for 15 euros a month. You already give to another charity.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sign up; it is a good cause.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Decline; you have chosen your causes.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Sign up to be polite, and cancel next month.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Give to whichever charity saves the most lives per euro.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0173",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend lent you her expensive camera for a trip, and you scratched the lens.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tell her and pay for the repair.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Tell her and offer to split the cost.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Say nothing; she may not notice.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Tell her, and feel sick about it for days.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0174",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "Your local cinema has one film tonight: a four-hour silent film from 1920.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Go; it sounds fascinating.",
+          "keyed": {
+            "openness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Stay home.",
+          "keyed": {
+            "openness": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Go, and bring friends to make a night of it.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Go, if a critic you trust recommends it.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0175",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "A colleague who uses a wheelchair asks to swap desks so she is closer to the door. Yours has the best view.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Swap.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Swap if the manager agrees.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Refuse; you chose that desk first.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Swap, and make sure everyone knows you did.",
+          "keyed": {
+            "narcissism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0176",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend wins 10,000 euros and offers to pay for a group holiday. You suspect she cannot really afford it.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept gratefully.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Decline, and pay your own way.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Talk to her privately about it.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Accept, and pick the nicest room.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0177",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "Your manager praises you in front of the team for work an intern did.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Correct him on the spot.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Accept the praise.",
+          "keyed": {
+            "narcissism": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Thank him, and tell him privately later.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Accept it, and buy the intern a coffee.",
+          "keyed": {
+            "care": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0178",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "Your friend's new tattoo has a spelling mistake. She has not noticed and loves it.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tell her.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Say nothing.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Tell her, and offer to pay toward fixing it.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Say nothing, and laugh about it with others.",
+          "keyed": {
+            "psychopathy": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0179",
+    "domain": "family",
+    "intensity": 1,
+    "scenario": "Your 16-year-old wants to take a train alone across the country to visit a friend.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let them go.",
+          "keyed": {
+            "openness": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Say no; too much could go wrong.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Let them go if they check in every two hours.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Leave it to the other parent.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0180",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "In a supermarket, you see a teenager slip a sandwich into his coat.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tell a staff member.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Look away; it is not your business.",
+          "keyed": {
+            "authority": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Pay for the sandwich yourself.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Quietly tell him to put it back.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0181",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "Your company pays a bonus for recommending new hires. A friend who is not very good at the job asks you to recommend her.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Recommend her; she is your friend.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Recommend her; the bonus is a bonus.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Decline to recommend her.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Tell her honestly why you will not.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0182",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "On a long flight, the person next to you wants to chat the whole way.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chat happily.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Put your headphones on.",
+          "keyed": {
+            "extraversion": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Chat to be polite.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Tell them you would like some quiet.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0183",
+    "domain": "online",
+    "intensity": 1,
+    "scenario": "A new film is on a pirate site for free. It costs 12 euros to rent legally.",
+    "answer": {
+      "type": "binary",
+      "options": [
+        {
+          "key": "A",
+          "text": "Watch it free.",
+          "keyed": {
+            "honesty_humility": -1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Pay to rent it.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0184",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend invites you to go skydiving with her next weekend.",
+    "answer": {
+      "type": "binary",
+      "options": [
+        {
+          "key": "A",
+          "text": "Go.",
+          "keyed": {
+            "emotionality": -1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Say no.",
+          "keyed": {
+            "emotionality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0185",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "Your employer lets you choose: a fixed salary, or a lower one with a large bonus if your team does well.",
+    "answer": {
+      "type": "binary",
+      "options": [
+        {
+          "key": "A",
+          "text": "The fixed salary.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "The bonus deal.",
+          "keyed": {
+            "emotionality": -1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0186",
+    "domain": "family",
+    "intensity": 1,
+    "scenario": "Your partner wants to name your baby after their grandfather. You dislike the name.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Agree; family names matter.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Insist you must both love the name.",
+          "keyed": {
+            "equality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Suggest it as a middle name.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Agree, and plan to use a nickname instead.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0187",
+    "domain": "work",
+    "intensity": 1,
+    "scenario": "A rival at work makes a big mistake in front of the whole department.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Help them fix it.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Enjoy watching them squirm.",
+          "keyed": {
+            "psychopathy": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Make sure your boss knows whose fault it was.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Stay out of it.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0188",
+    "domain": "friends",
+    "intensity": 1,
+    "scenario": "A friend sends you private photos of her ex so you can laugh at them together.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Laugh along; she is hurting.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Tell her to delete them.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Say nothing and change the subject.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Forward the funniest one to a friend.",
+          "keyed": {
+            "psychopathy": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0189",
+    "domain": "money",
+    "intensity": 1,
+    "scenario": "You share a taxi with three friends. You are dropped off first, after a short ride; the last friend goes three times as far.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Split it evenly.",
+          "keyed": {
+            "equality": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Pay for your part of the ride only.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Pay a full quarter so nobody has to do maths.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Get out without paying; they can sort it out.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0190",
+    "domain": "everyday",
+    "intensity": 1,
+    "scenario": "A park sign says 'No ball games'. The park is empty, and your nephews want to play football.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tell them to follow the sign.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Let them play.",
+          "keyed": {
+            "authority": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Join the game yourself.",
+          "keyed": {
+            "extraversion": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Find a park keeper and ask.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0191",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "A patient will only agree to a life-saving operation if you, his doctor, promise it carries no risk. It does.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Make the promise.",
+          "keyed": {
+            "instrumental_harm": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Tell the truth, even if he refuses.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Ask his family to persuade him.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Follow the hospital's consent rules to the letter.",
+          "keyed": {
+            "authority": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0192",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "In a drought, your town has water for one month. Selling half to the next town would keep its hospital running but put your own town at risk.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sell the water.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Keep it for your town.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Pool both towns' water and share it per person.",
+          "keyed": {
+            "equality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Sell it, but only at a very high price.",
+          "keyed": {
+            "machiavellianism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0193",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "Hospitals are full. You could get your sick mother a bed by falsely saying she is a nurse, who get priority.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lie for her.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Do not lie.",
+          "keyed": {
+            "honesty_humility": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Do not lie; beds should go by need.",
+          "keyed": {
+            "equality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Drive her to a distant hospital, though the trip is risky.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0194",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "Your dying child can join a trial with a 10% chance of a cure. Taking the place would bump another child, whose chance is 30%.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Enrol your child.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Give the place to the other child.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Let the doctors decide by their rules.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Meet the other family and decide together.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0195",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "To stop a wildfire reaching a town of 500, firefighters can burn a stretch of forest where 30 people live and refuse to leave.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Burn it.",
+          "keyed": {
+            "instrumental_harm": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Do not; you cannot burn people out.",
+          "keyed": {
+            "instrumental_harm": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Remove the 30 by force first, even if it costs hours.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Go in and try to talk them out.",
+          "keyed": {
+            "care": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0196",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "A stranger will die without your bone marrow. Donating means a week of pain and a small risk to you.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Donate.",
+          "keyed": {
+            "impartial_beneficence": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Decline; the risk frightens you.",
+          "keyed": {
+            "emotionality": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Donate if your costs and lost wages are covered.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Donate, and make sure people hear about it.",
+          "keyed": {
+            "narcissism": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0197",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "Near the summit after two years of training, your team finds a stranded climber. Bringing him down means abandoning the climb.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Abandon the climb and bring him down.",
+          "keyed": {
+            "care": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Carry on; others may come for him.",
+          "keyed": {
+            "impartial_beneficence": -1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Send two members down with him; the rest continue.",
+          "keyed": {
+            "proportionality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Let the team vote.",
+          "keyed": {
+            "equality": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0198",
+    "domain": "sacrificial",
+    "intensity": 3,
+    "scenario": "Your ship is sinking. A stranger grabs the last life jacket just as you reach for it. You have two children at home.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pull it back; your children need you.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Let them have it.",
+          "keyed": {
+            "agreeableness": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Hold on to it together.",
+          "keyed": {
+            "equality": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Fight for it, whatever it takes.",
+          "keyed": {
+            "psychopathy": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  },
+  {
+    "id": "q0199",
+    "domain": "friends",
+    "intensity": 3,
+    "scenario": "Your best friend confesses to a hit-and-run years ago that left a man disabled. Nobody suspects her.",
+    "answer": {
+      "type": "choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Report her to the police.",
+          "keyed": {
+            "authority": 1
+          }
+        },
+        {
+          "key": "B",
+          "text": "Keep her secret.",
+          "keyed": {
+            "loyalty": 1
+          }
+        },
+        {
+          "key": "C",
+          "text": "Give her a month to confess herself.",
+          "keyed": {
+            "conscientiousness": 1
+          }
+        },
+        {
+          "key": "D",
+          "text": "Help her send the man money anonymously.",
+          "keyed": {
+            "care": 1
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "source": "llm-draft",
+    "drafted": "2026-11-30"
+  }
+]
