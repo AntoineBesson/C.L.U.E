@@ -1,0 +1,61 @@
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 50/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 100/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 150/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 200/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 250/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 300/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 350/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 400/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 450/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 500/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 550/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 600/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 650/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 700/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 750/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 800/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 850/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 900/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 950/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1000/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1050/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1100/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1150/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1200/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1250/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1300/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1350/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1400/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1450/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1500/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1550/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1600/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1650/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1700/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1750/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1800/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1850/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1900/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 1950/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2000/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2050/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2100/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2150/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2200/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2250/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2300/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2350/2550
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2400/2550
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2450/2550
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2500/2550
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+rate limited, waiting: HTTP Error 429: Too Many Requests: {"error":{"message":"Rate limit exceeded: free-models-per-min. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"20","X-RateLimit-Remaining":"0","X-RateLimit-
+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: 2550/2550
