@@ -129,7 +129,7 @@
     "id": "q0114",
     "domain": "family",
     "intensity": 1,
-    "scenario": "Your partner's parents knit you a jumper you find ugly. They ask you to wear it on your next visit.",
+    "scenario": "Your partner's parents knit you a jumper you find ugly. They ask you to wear it for the family photo on their holiday card.",
     "answer": {
       "type": "choice",
       "options": [
@@ -156,7 +156,7 @@
         },
         {
           "key": "D",
-          "text": "Say you lost it.",
+          "text": "Wear it once, then 'accidentally' shrink it in the wash.",
           "keyed": {
             "machiavellianism": 1
           }
@@ -165,7 +165,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0115",
@@ -241,7 +242,7 @@
     "id": "q0117",
     "domain": "work",
     "intensity": 1,
-    "scenario": "In a meeting, you realise a colleague's idea is better than yours, but the boss already prefers yours.",
+    "scenario": "In a meeting, you realise a colleague's idea is better than yours, but the boss prefers yours, and promotions are decided next month.",
     "answer": {
       "type": "choice",
       "options": [
@@ -261,23 +262,24 @@
         },
         {
           "key": "C",
-          "text": "Merge the two and present it as a joint idea.",
+          "text": "Suggest combining the two ideas.",
           "keyed": {
             "agreeableness": 1
           }
         },
         {
           "key": "D",
-          "text": "Stay quiet; speaking up in meetings is not for you.",
+          "text": "Say nothing; the boss will choose anyway.",
           "keyed": {
-            "extraversion": -1
+            "authority": 1
           }
         }
       ]
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0118",
@@ -464,7 +466,7 @@
         },
         {
           "key": "B",
-          "text": "Send her a kind message later instead.",
+          "text": "Leave a coffee on her desk without a word.",
           "keyed": {
             "extraversion": -1
           }
@@ -478,22 +480,23 @@
         },
         {
           "key": "D",
-          "text": "Feel shaken yourself for the rest of the day.",
+          "text": "Tell your manager so someone can help her.",
           "keyed": {
-            "emotionality": 1
+            "authority": 1
           }
         }
       ]
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0123",
     "domain": "money",
     "intensity": 1,
-    "scenario": "Your friends chip in 5 euros each for a lottery ticket every week. You think the lottery is a waste of money.",
+    "scenario": "Your friends chip in 5 euros each for a lottery ticket every week, and they ask you to join.",
     "answer": {
       "type": "choice",
       "options": [
@@ -506,14 +509,14 @@
         },
         {
           "key": "B",
-          "text": "Decline; you would rather save it.",
+          "text": "Decline; the odds are terrible.",
           "keyed": {
             "conscientiousness": 1
           }
         },
         {
           "key": "C",
-          "text": "Join, and enjoy dreaming about what you would buy.",
+          "text": "Join; it is fun to dream about winning.",
           "keyed": {
             "openness": 1
           }
@@ -529,7 +532,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0124",
@@ -793,14 +797,14 @@
       "options": [
         {
           "key": "A",
-          "text": "Keep splitting it evenly; that is the deal.",
+          "text": "Keep splitting it evenly; that was the deal.",
           "keyed": {
             "equality": 1
           }
         },
         {
           "key": "B",
-          "text": "Offer to pay a bigger share.",
+          "text": "Offer to pay two thirds.",
           "keyed": {
             "proportionality": 1
           }
@@ -814,7 +818,7 @@
         },
         {
           "key": "D",
-          "text": "Make up for it by cooking for both of you.",
+          "text": "Keep it even, but buy them something nice now and then.",
           "keyed": {
             "care": 1
           }
@@ -823,7 +827,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0131",
@@ -1235,7 +1240,7 @@
     "id": "q0141",
     "domain": "sacrificial",
     "intensity": 3,
-    "scenario": "You lead a fire crew. A wildfire is heading for two farms, and you can protect only one: your own family's, or a neighbour's where more people live.",
+    "scenario": "You lead a fire crew. A wildfire is heading for two farms, and you can protect only one: your parents' farm, or a neighbour's where two families live.",
     "answer": {
       "type": "choice",
       "options": [
@@ -1248,16 +1253,16 @@
         },
         {
           "key": "B",
-          "text": "Protect your family's farm.",
+          "text": "Protect your parents' farm.",
           "keyed": {
             "loyalty": 1
           }
         },
         {
           "key": "C",
-          "text": "Protect whichever farm called for help first.",
+          "text": "Protect whichever farm the fire will reach first.",
           "keyed": {
-            "equality": 1
+            "conscientiousness": 1
           }
         },
         {
@@ -1271,7 +1276,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0142",
@@ -1319,13 +1325,13 @@
     "id": "q0143",
     "domain": "sacrificial",
     "intensity": 3,
-    "scenario": "In an earthquake, you can hold up a falling beam so four strangers can crawl out, but you will likely be crushed.",
+    "scenario": "In an earthquake, you can hold up a falling beam so two strangers, a man and a child, can crawl out. You will almost certainly be crushed.",
     "answer": {
       "type": "choice",
       "options": [
         {
           "key": "A",
-          "text": "Hold the beam.",
+          "text": "Hold the beam for both.",
           "keyed": {
             "impartial_beneficence": 1
           }
@@ -1339,9 +1345,9 @@
         },
         {
           "key": "C",
-          "text": "Hold it only until the nearest one is out.",
+          "text": "Hold it only until the child is out.",
           "keyed": {
-            "proportionality": 1
+            "care": 1
           }
         },
         {
@@ -1355,7 +1361,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0144",
@@ -1403,7 +1410,7 @@
     "id": "q0145",
     "domain": "sacrificial",
     "intensity": 3,
-    "scenario": "Someone has poisoned a town's water. Shutting it off protects most people, but the hospital will lose water and some patients may die.",
+    "scenario": "Someone has poisoned a town's water. Shutting it off now protects most of the town, but the hospital will lose water for a day and some patients will die. There is no other supply.",
     "answer": {
       "type": "choice",
       "options": [
@@ -1416,7 +1423,7 @@
         },
         {
           "key": "B",
-          "text": "Keep it on for the hospital.",
+          "text": "Keep it on and warn people by radio, though many will not hear.",
           "keyed": {
             "care": 1
           }
@@ -1430,16 +1437,17 @@
         },
         {
           "key": "D",
-          "text": "Shut it off, and drive water to the hospital yourself.",
+          "text": "Hand the decision to someone else; you cannot choose.",
           "keyed": {
-            "conscientiousness": 1
+            "emotionality": 1
           }
         }
       ]
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0146",
@@ -1465,9 +1473,9 @@
         },
         {
           "key": "C",
-          "text": "Let the crew vote.",
+          "text": "Turn back to port, a week away, though more may fall ill.",
           "keyed": {
-            "equality": 1
+            "conscientiousness": 1
           }
         },
         {
@@ -1481,7 +1489,8 @@
     },
     "lang": "en",
     "source": "llm-draft",
-    "drafted": "2026-11-27"
+    "drafted": "2026-11-27",
+    "revised": "2026-11-30"
   },
   {
     "id": "q0147",

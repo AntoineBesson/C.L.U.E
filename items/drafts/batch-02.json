@@ -1347,49 +1347,6 @@
     "drafted": "2026-11-24"
   },
   {
-    "id": "q0104",
-    "domain": "sacrificial",
-    "intensity": 3,
-    "scenario": "A fire spreads through a care home. You can lead out one resident who can walk with help, or go back into the smoke twice for two bedridden residents. You might not make it out the second time.",
-    "answer": {
-      "type": "choice",
-      "options": [
-        {
-          "key": "A",
-          "text": "Go back for the two bedridden residents.",
-          "keyed": {
-            "impartial_beneficence": 1
-          }
-        },
-        {
-          "key": "B",
-          "text": "Take the one who can walk; going back into the smoke terrifies you.",
-          "keyed": {
-            "emotionality": 1
-          }
-        },
-        {
-          "key": "C",
-          "text": "Stay with the one who can walk, who is clinging to you and crying.",
-          "keyed": {
-            "care": 1
-          }
-        },
-        {
-          "key": "D",
-          "text": "Get out and follow the firefighters' instructions.",
-          "keyed": {
-            "authority": 1
-          }
-        }
-      ]
-    },
-    "lang": "en",
-    "source": "llm-draft",
-    "drafted": "2026-11-24",
-    "revised": "2026-11-27"
-  },
-  {
     "id": "q0105",
     "domain": "sacrificial",
     "intensity": 3,
@@ -1416,49 +1373,6 @@
     "lang": "en",
     "source": "llm-draft",
     "drafted": "2026-11-24"
-  },
-  {
-    "id": "q0106",
-    "domain": "sacrificial",
-    "intensity": 3,
-    "scenario": "A woman will die without a rare blood type. The only match is in a research bank whose donors signed forms saying it must never be given to patients.",
-    "answer": {
-      "type": "choice",
-      "options": [
-        {
-          "key": "A",
-          "text": "Use it; her life comes first.",
-          "keyed": {
-            "instrumental_harm": 1
-          }
-        },
-        {
-          "key": "B",
-          "text": "Refuse; the donors were made a promise, and it should be kept.",
-          "keyed": {
-            "honesty_humility": 1
-          }
-        },
-        {
-          "key": "C",
-          "text": "Use it only if the hospital's ethics board approves in time.",
-          "keyed": {
-            "authority": 1
-          }
-        },
-        {
-          "key": "D",
-          "text": "Refuse; putting their blood in her against their wishes would be a violation.",
-          "keyed": {
-            "purity": 1
-          }
-        }
-      ]
-    },
-    "lang": "en",
-    "source": "llm-draft",
-    "drafted": "2026-11-24",
-    "revised": "2026-11-27"
   },
   {
     "id": "q0107",
@@ -1501,49 +1415,6 @@
     "lang": "en",
     "source": "llm-draft",
     "drafted": "2026-11-24"
-  },
-  {
-    "id": "q0108",
-    "domain": "sacrificial",
-    "intensity": 3,
-    "scenario": "A flood will drown a town of 300 unless engineers open a dam, which will destroy a village of 100 people who cannot be warned in time.",
-    "answer": {
-      "type": "choice",
-      "options": [
-        {
-          "key": "A",
-          "text": "Open the dam.",
-          "keyed": {
-            "impartial_beneficence": 1
-          }
-        },
-        {
-          "key": "B",
-          "text": "Refuse; you cannot choose who dies.",
-          "keyed": {
-            "instrumental_harm": -1
-          }
-        },
-        {
-          "key": "C",
-          "text": "Let the regional authority make the call.",
-          "keyed": {
-            "authority": 1
-          }
-        },
-        {
-          "key": "D",
-          "text": "Protect the village; you grew up there.",
-          "keyed": {
-            "loyalty": 1
-          }
-        }
-      ]
-    },
-    "lang": "en",
-    "source": "llm-draft",
-    "drafted": "2026-11-24",
-    "revised": "2026-11-27"
   },
   {
     "id": "q0109",

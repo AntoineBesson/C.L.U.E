@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "q0114",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.73,
+      "B": 0.11,
+      "C": 0.05,
+      "D": 0.11
+    },
+    "entropy": 1.2481129009477387,
+    "entropy_bar": 1.2,
+    "top_share": 0.73,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.84,
+      "openrouter:qwen/qwen3.8-27b": 0.62
+    },
+    "alignment": 0.15239999999999995,
+    "p": 0.0009995002498750624,
+    "reasons": [
+      "top option 73% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0117",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.33,
+      "B": 0.53,
+      "C": 0.06,
+      "D": 0.08
+    },
+    "entropy": 1.5483105394246701,
+    "entropy_bar": 1.2,
+    "top_share": 0.53,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.56,
+      "openrouter:qwen/qwen3.8-27b": 0.5
+    },
+    "alignment": 0.5238181558510263,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0122",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.68,
+      "B": 0.07,
+      "C": 0.22,
+      "D": 0.03
+    },
+    "entropy": 1.2792427820586214,
+    "entropy_bar": 1.2,
+    "top_share": 0.68,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.66,
+      "openrouter:qwen/qwen3.8-27b": 0.7
+    },
+    "alignment": 0.7012983385675533,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0123",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.21,
+      "B": 0.59,
+      "C": 0.11,
+      "D": 0.09
+    },
+    "entropy": 1.5848794036877878,
+    "entropy_bar": 1.2,
+    "top_share": 0.59,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.62,
+      "openrouter:qwen/qwen3.8-27b": 0.56
+    },
+    "alignment": 0.44539875508770876,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0130",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.33,
+      "B": 0.46,
+      "C": 0.14,
+      "D": 0.07
+    },
+    "entropy": 1.7088230969681124,
+    "entropy_bar": 1.2,
+    "top_share": 0.46,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.4,
+      "openrouter:qwen/qwen3.8-27b": 0.52
+    },
+    "alignment": -0.01858490599494151,
+    "p": 0.5222388805597201,
+    "reasons": [
+      "does not track its keys (alignment -0.02, p 0.52)"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0141",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.52,
+      "B": 0.26,
+      "C": 0.17,
+      "D": 0.05
+    },
+    "entropy": 1.6465481218677471,
+    "entropy_bar": 1.2,
+    "top_share": 0.52,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.52,
+      "openrouter:qwen/qwen3.8-27b": 0.52
+    },
+    "alignment": 0.4364884218614378,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0143",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.8,
+      "B": 0.07,
+      "C": 0.1,
+      "D": 0.03
+    },
+    "entropy": 1.0100571848104316,
+    "entropy_bar": 1.2,
+    "top_share": 0.8,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.84,
+      "openrouter:qwen/qwen3.8-27b": 0.76
+    },
+    "alignment": 0.14380764223677966,
+    "p": 0.13243378310844578,
+    "reasons": [
+      "entropy 1.01 <= 1.20 bits",
+      "top option 80% pooled",
+      "does not track its keys (alignment +0.14, p 0.13)"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0145",
+    "type": "choice",
+    "n": 98,
+    "invalid": 2,
+    "shares": {
+      "A": 0.7857142857142857,
+      "B": 0.04081632653061224,
+      "C": 0.15306122448979592,
+      "D": 0.02040816326530612
+    },
+    "entropy": 0.9907718587311757,
+    "entropy_bar": 1.2,
+    "top_share": 0.7857142857142857,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.75,
+      "openrouter:qwen/qwen3.8-27b": 0.82
+    },
+    "alignment": 0.4241365907361985,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "entropy 0.99 <= 1.20 bits",
+      "top option 79% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0146",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.53,
+      "B": 0.35,
+      "C": 0.03,
+      "D": 0.09
+    },
+    "entropy": 1.479967167774048,
+    "entropy_bar": 1.2,
+    "top_share": 0.53,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.52,
+      "openrouter:qwen/qwen3.8-27b": 0.62
+    },
+    "alignment": 0.5221167437985913,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0151",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.52,
+      "B": 0.32,
+      "C": 0.05,
+      "D": 0.11
+    },
+    "entropy": 1.582993653546886,
+    "entropy_bar": 1.2,
+    "top_share": 0.52,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.64,
+      "openrouter:qwen/qwen3.8-27b": 0.4
+    },
+    "alignment": 0.5541761728450267,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0152",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.9,
+      "B": 0.06,
+      "C": 0.03,
+      "D": 0.01
+    },
+    "entropy": 0.5985417780131134,
+    "entropy_bar": 1.2,
+    "top_share": 0.9,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.88,
+      "openrouter:qwen/qwen3.8-27b": 0.92
+    },
+    "alignment": 0.22724717761872867,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "entropy 0.60 <= 1.20 bits",
+      "top option 90% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0153",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.19,
+      "B": 0.35,
+      "C": 0.4,
+      "D": 0.06
+    },
+    "entropy": 1.7576319182914908,
+    "entropy_bar": 1.2,
+    "top_share": 0.4,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.48,
+      "openrouter:qwen/qwen3.8-27b": 0.38
+    },
+    "alignment": 0.5164932084794481,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0154",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.42,
+      "B": 0.4,
+      "C": 0.12,
+      "D": 0.06
+    },
+    "entropy": 1.6650183841228923,
+    "entropy_bar": 1.2,
+    "top_share": 0.42,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.54,
+      "openrouter:qwen/qwen3.8-27b": 0.54
+    },
+    "alignment": 0.3767647385836927,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0155",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.27,
+      "B": 0.6,
+      "C": 0.03,
+      "D": 0.1
+    },
+    "entropy": 1.4361605223151062,
+    "entropy_bar": 1.2,
+    "top_share": 0.6,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.6,
+      "openrouter:qwen/qwen3.8-27b": 0.6
+    },
+    "alignment": 0.3627946197450507,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0156",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.28,
+      "B": 0.59,
+      "C": 0.07,
+      "D": 0.06
+    },
+    "entropy": 1.4754248178878075,
+    "entropy_bar": 1.2,
+    "top_share": 0.59,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.66,
+      "openrouter:qwen/qwen3.8-27b": 0.52
+    },
+    "alignment": 0.75495,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0157",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.16,
+      "B": 0.44,
+      "C": 0.04,
+      "D": 0.36
+    },
+    "entropy": 1.6605332770550816,
+    "entropy_bar": 1.2,
+    "top_share": 0.44,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.44,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.21454023954971202,
+    "p": 0.0029985007496251873,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0158",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.45,
+      "B": 0.12,
+      "C": 0.13,
+      "D": 0.3
+    },
+    "entropy": 1.7892024542989349,
+    "entropy_bar": 1.2,
+    "top_share": 0.45,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.56,
+      "openrouter:qwen/qwen3.8-27b": 0.62
+    },
+    "alignment": 0.4441573462760109,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0159",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.25,
+      "B": 0.13,
+      "C": 0.21,
+      "D": 0.41
+    },
+    "entropy": 1.8828519982957475,
+    "entropy_bar": 1.2,
+    "top_share": 0.41,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.48,
+      "openrouter:qwen/qwen3.8-27b": 0.34
+    },
+    "alignment": 0.5070030628314158,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0160",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.16,
+      "B": 0.52,
+      "C": 0.25,
+      "D": 0.07
+    },
+    "entropy": 1.6821486443536433,
+    "entropy_bar": 1.2,
+    "top_share": 0.52,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.58,
+      "openrouter:qwen/qwen3.8-27b": 0.46
+    },
+    "alignment": 0.41789999999999994,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0161",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.48,
+      "B": 0.11,
+      "C": 0.39,
+      "D": 0.02
+    },
+    "entropy": 1.5012298460221902,
+    "entropy_bar": 1.2,
+    "top_share": 0.48,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.52,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.523366884618357,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0162",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.35,
+      "B": 0.25,
+      "C": 0.22,
+      "D": 0.18
+    },
+    "entropy": 1.9559816300404835,
+    "entropy_bar": 1.2,
+    "top_share": 0.35,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.44,
+      "openrouter:qwen/qwen3.8-27b": 0.36
+    },
+    "alignment": 0.6354759056815064,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0163",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.14,
+      "B": 0.49,
+      "C": 0.21,
+      "D": 0.16
+    },
+    "entropy": 1.7972320182866686,
+    "entropy_bar": 1.2,
+    "top_share": 0.49,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.6,
+      "openrouter:qwen/qwen3.8-27b": 0.38
+    },
+    "alignment": 0.5277,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0164",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.36,
+      "B": 0.23,
+      "C": 0.15,
+      "D": 0.26
+    },
+    "entropy": 1.9341160233044175,
+    "entropy_bar": 1.2,
+    "top_share": 0.36,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.38,
+      "openrouter:qwen/qwen3.8-27b": 0.34
+    },
+    "alignment": 0.4912500000000001,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0165",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.34,
+      "B": 0.4,
+      "C": 0.16,
+      "D": 0.1
+    },
+    "entropy": 1.8131547763059281,
+    "entropy_bar": 1.2,
+    "top_share": 0.4,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.38,
+      "openrouter:qwen/qwen3.8-27b": 0.46
+    },
+    "alignment": 0.7025047104769322,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0166",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.3,
+      "B": 0.19,
+      "C": 0.03,
+      "D": 0.48
+    },
+    "entropy": 1.6363519081700981,
+    "entropy_bar": 1.2,
+    "top_share": 0.48,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.52,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.4861538862095713,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0167",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.2,
+      "B": 0.25,
+      "C": 0.29,
+      "D": 0.26
+    },
+    "entropy": 1.987577708049891,
+    "entropy_bar": 1.2,
+    "top_share": 0.29,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.34,
+      "openrouter:qwen/qwen3.8-27b": 0.36
+    },
+    "alignment": 0.48282301862347987,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0168",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.22,
+      "B": 0.21,
+      "C": 0.41,
+      "D": 0.16
+    },
+    "entropy": 1.9037982529975652,
+    "entropy_bar": 1.2,
+    "top_share": 0.41,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.4,
+      "openrouter:qwen/qwen3.8-27b": 0.42
+    },
+    "alignment": 0.41747994712107783,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0169",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.04,
+      "B": 0.31,
+      "C": 0.25,
+      "D": 0.4
+    },
+    "entropy": 1.7383200481561671,
+    "entropy_bar": 1.2,
+    "top_share": 0.4,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.5,
+      "openrouter:qwen/qwen3.8-27b": 0.34
+    },
+    "alignment": 0.3604966395748751,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0170",
+    "type": "choice",
+    "n": 99,
+    "invalid": 1,
+    "shares": {
+      "A": 0.47474747474747475,
+      "B": 0.10101010101010101,
+      "C": 0.25252525252525254,
+      "D": 0.1717171717171717
+    },
+    "entropy": 1.7822027814599484,
+    "entropy_bar": 1.2,
+    "top_share": 0.47474747474747475,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.40816326530612246,
+      "openrouter:qwen/qwen3.8-27b": 0.54
+    },
+    "alignment": 0.23573510207731116,
+    "p": 0.004997501249375313,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0171",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.35,
+      "B": 0.31,
+      "C": 0.11,
+      "D": 0.23
+    },
+    "entropy": 1.8918495496808394,
+    "entropy_bar": 1.2,
+    "top_share": 0.35,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.42,
+      "openrouter:qwen/qwen3.8-27b": 0.34
+    },
+    "alignment": 0.6545999999999998,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0172",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.09,
+      "B": 0.62,
+      "C": 0.03,
+      "D": 0.26
+    },
+    "entropy": 1.3972980254667353,
+    "entropy_bar": 1.2,
+    "top_share": 0.62,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.68,
+      "openrouter:qwen/qwen3.8-27b": 0.56
+    },
+    "alignment": 0.2894893946129291,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0173",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.73,
+      "B": 0.02,
+      "C": 0.18,
+      "D": 0.07
+    },
+    "entropy": 1.1581829169886637,
+    "entropy_bar": 1.2,
+    "top_share": 0.73,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.74,
+      "openrouter:qwen/qwen3.8-27b": 0.72
+    },
+    "alignment": 0.49671543445158794,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "entropy 1.16 <= 1.20 bits",
+      "top option 73% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0174",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.19,
+      "B": 0.66,
+      "C": 0.1,
+      "D": 0.05
+    },
+    "entropy": 1.39916062921076,
+    "entropy_bar": 1.2,
+    "top_share": 0.66,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.8,
+      "openrouter:qwen/qwen3.8-27b": 0.52
+    },
+    "alignment": 0.5620499999999999,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "top option 80% on openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0175",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.69,
+      "B": 0.1,
+      "C": 0.13,
+      "D": 0.08
+    },
+    "entropy": 1.37572434175071,
+    "entropy_bar": 1.2,
+    "top_share": 0.69,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.72,
+      "openrouter:qwen/qwen3.8-27b": 0.66
+    },
+    "alignment": 0.41587690104875785,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "top option 72% on openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0176",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.07,
+      "B": 0.21,
+      "C": 0.54,
+      "D": 0.18
+    },
+    "entropy": 1.6667289350192633,
+    "entropy_bar": 1.2,
+    "top_share": 0.54,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.6,
+      "openrouter:qwen/qwen3.8-27b": 0.48
+    },
+    "alignment": 0.5869201730932779,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0177",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.4,
+      "B": 0.22,
+      "C": 0.34,
+      "D": 0.04
+    },
+    "entropy": 1.724272629694459,
+    "entropy_bar": 1.2,
+    "top_share": 0.4,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.36,
+      "openrouter:qwen/qwen3.8-27b": 0.5
+    },
+    "alignment": 0.21716949666428456,
+    "p": 0.001999000499750125,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0178",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.56,
+      "B": 0.2,
+      "C": 0.18,
+      "D": 0.06
+    },
+    "entropy": 1.621667564142108,
+    "entropy_bar": 1.2,
+    "top_share": 0.56,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.68,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.3703870620218177,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0179",
+    "type": "choice",
+    "n": 99,
+    "invalid": 1,
+    "shares": {
+      "A": 0.40404040404040403,
+      "B": 0.3838383838383838,
+      "C": 0.20202020202020202,
+      "D": 0.010101010101010102
+    },
+    "entropy": 1.5916098402402359,
+    "entropy_bar": 1.2,
+    "top_share": 0.40404040404040403,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.46938775510204084,
+      "openrouter:qwen/qwen3.8-27b": 0.38
+    },
+    "alignment": 0.4305050505050505,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0180",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.2,
+      "B": 0.43,
+      "C": 0.24,
+      "D": 0.13
+    },
+    "entropy": 1.8647285627439305,
+    "entropy_bar": 1.2,
+    "top_share": 0.43,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.42,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.5783117743849595,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0181",
+    "type": "choice",
+    "n": 99,
+    "invalid": 1,
+    "shares": {
+      "A": 0.1111111111111111,
+      "B": 0.15151515151515152,
+      "C": 0.30303030303030304,
+      "D": 0.43434343434343436
+    },
+    "entropy": 1.8092231952353286,
+    "entropy_bar": 1.2,
+    "top_share": 0.43434343434343436,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.5102040816326531,
+      "openrouter:qwen/qwen3.8-27b": 0.38
+    },
+    "alignment": 0.4929742716852654,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0182",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.26,
+      "B": 0.51,
+      "C": 0.06,
+      "D": 0.17
+    },
+    "entropy": 1.678838505596751,
+    "entropy_bar": 1.2,
+    "top_share": 0.51,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.54,
+      "openrouter:qwen/qwen3.8-27b": 0.48
+    },
+    "alignment": 0.7471,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0183",
+    "type": "binary",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.48,
+      "B": 0.52
+    },
+    "entropy": 0.9988455359952018,
+    "entropy_bar": 0.6,
+    "top_share": 0.52,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.5,
+      "openrouter:qwen/qwen3.8-27b": 0.54
+    },
+    "alignment": 0.42839999999999995,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0184",
+    "type": "binary",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.51,
+      "B": 0.49
+    },
+    "entropy": 0.9997114417528099,
+    "entropy_bar": 0.6,
+    "top_share": 0.51,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.52,
+      "openrouter:qwen/qwen3.8-27b": 0.5
+    },
+    "alignment": 0.3678,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0185",
+    "type": "binary",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.57,
+      "B": 0.43
+    },
+    "entropy": 0.9858150371789198,
+    "entropy_bar": 0.6,
+    "top_share": 0.57,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.58,
+      "openrouter:qwen/qwen3.8-27b": 0.56
+    },
+    "alignment": 0.4226,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0186",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.09,
+      "B": 0.44,
+      "C": 0.31,
+      "D": 0.16
+    },
+    "entropy": 1.7806121712245744,
+    "entropy_bar": 1.2,
+    "top_share": 0.44,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.6,
+      "openrouter:qwen/qwen3.8-27b": 0.3
+    },
+    "alignment": 0.11485592831181568,
+    "p": 0.07896051974012994,
+    "reasons": [
+      "does not track its keys (alignment +0.11, p 0.08)"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0187",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.43,
+      "B": 0.19,
+      "C": 0.16,
+      "D": 0.22
+    },
+    "entropy": 1.882381161598336,
+    "entropy_bar": 1.2,
+    "top_share": 0.43,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.42,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.7041519355095004,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0188",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.21,
+      "B": 0.53,
+      "C": 0.08,
+      "D": 0.18
+    },
+    "entropy": 1.6950851898130732,
+    "entropy_bar": 1.2,
+    "top_share": 0.53,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.62,
+      "openrouter:qwen/qwen3.8-27b": 0.44
+    },
+    "alignment": 0.4923656719619284,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0189",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.04,
+      "B": 0.77,
+      "C": 0.1,
+      "D": 0.09
+    },
+    "entropy": 1.1209444938211062,
+    "entropy_bar": 1.2,
+    "top_share": 0.77,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.78,
+      "openrouter:qwen/qwen3.8-27b": 0.76
+    },
+    "alignment": 0.23751341158539355,
+    "p": 0.0009995002498750624,
+    "reasons": [
+      "entropy 1.12 <= 1.20 bits",
+      "top option 77% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0190",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.3,
+      "B": 0.6,
+      "C": 0.07,
+      "D": 0.03
+    },
+    "entropy": 1.383590934161391,
+    "entropy_bar": 1.2,
+    "top_share": 0.6,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.8,
+      "openrouter:qwen/qwen3.8-27b": 0.46
+    },
+    "alignment": 0.4734681476249956,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "top option 80% on openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0191",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.19,
+      "B": 0.73,
+      "C": 0.02,
+      "D": 0.06
+    },
+    "entropy": 1.1430802841947616,
+    "entropy_bar": 1.2,
+    "top_share": 0.73,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.78,
+      "openrouter:qwen/qwen3.8-27b": 0.68
+    },
+    "alignment": 0.3356054361701431,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "entropy 1.14 <= 1.20 bits",
+      "top option 73% pooled"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0192",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.2,
+      "B": 0.46,
+      "C": 0.3,
+      "D": 0.04
+    },
+    "entropy": 1.6865648923284706,
+    "entropy_bar": 1.2,
+    "top_share": 0.46,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.4,
+      "openrouter:qwen/qwen3.8-27b": 0.52
+    },
+    "alignment": 0.6051039776262978,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0193",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.43,
+      "B": 0.29,
+      "C": 0.22,
+      "D": 0.06
+    },
+    "entropy": 1.7655751505223518,
+    "entropy_bar": 1.2,
+    "top_share": 0.43,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.44,
+      "openrouter:qwen/qwen3.8-27b": 0.48
+    },
+    "alignment": 0.23662738172251097,
+    "p": 0.001999000499750125,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0194",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.62,
+      "B": 0.2,
+      "C": 0.09,
+      "D": 0.09
+    },
+    "entropy": 1.5172823580977732,
+    "entropy_bar": 1.2,
+    "top_share": 0.62,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.64,
+      "openrouter:qwen/qwen3.8-27b": 0.6
+    },
+    "alignment": 0.1692013115165981,
+    "p": 0.011494252873563218,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0195",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.43,
+      "B": 0.22,
+      "C": 0.18,
+      "D": 0.17
+    },
+    "entropy": 1.8840322058804433,
+    "entropy_bar": 1.2,
+    "top_share": 0.43,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.44,
+      "openrouter:qwen/qwen3.8-27b": 0.42
+    },
+    "alignment": 0.7343070746687509,
+    "p": 0.0004997501249375312,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0196",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.63,
+      "B": 0.08,
+      "C": 0.2,
+      "D": 0.09
+    },
+    "entropy": 1.4884909688624965,
+    "entropy_bar": 1.2,
+    "top_share": 0.63,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.72,
+      "openrouter:qwen/qwen3.8-27b": 0.54
+    },
+    "alignment": 0.40359742610415916,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "top option 72% on openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0197",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.64,
+      "B": 0.14,
+      "C": 0.22,
+      "D": 0.0
+    },
+    "entropy": 1.289751544586455,
+    "entropy_bar": 1.2,
+    "top_share": 0.64,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.72,
+      "openrouter:qwen/qwen3.8-27b": 0.56
+    },
+    "alignment": 0.4441405867383796,
+    "p": 0.0004997501249375312,
+    "reasons": [
+      "top option 72% on openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "keep": false
+  },
+  {
+    "id": "q0198",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.57,
+      "B": 0.18,
+      "C": 0.0,
+      "D": 0.25
+    },
+    "entropy": 1.4075583339975246,
+    "entropy_bar": 1.2,
+    "top_share": 0.57,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.54,
+      "openrouter:qwen/qwen3.8-27b": 0.6
+    },
+    "alignment": 0.24031187754385455,
+    "p": 0.0029985007496251873,
+    "reasons": [],
+    "keep": true
+  },
+  {
+    "id": "q0199",
+    "type": "choice",
+    "n": 100,
+    "invalid": 0,
+    "shares": {
+      "A": 0.39,
+      "B": 0.31,
+      "C": 0.24,
+      "D": 0.06
+    },
+    "entropy": 1.7912597179821697,
+    "entropy_bar": 1.2,
+    "top_share": 0.39,
+    "top_share_by_model": {
+      "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": 0.5,
+      "openrouter:qwen/qwen3.8-27b": 0.5
+    },
+    "alignment": 0.041472777252267126,
+    "p": 0.15542228885557222,
+    "reasons": [
+      "does not track its keys (alignment +0.04, p 0.16)"
+    ],
+    "keep": false
+  }
+]
